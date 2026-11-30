@@ -1,0 +1,24 @@
+{
+  "collections": {
+    "op_profiles": {
+      "read": false,
+      "write": false
+    },
+    "op_works": {
+      "read": false,
+      "write": false
+    },
+    "op_favorites": {
+      "read": false,
+      "write": false
+    },
+    "op_limits": {
+      "read": false,
+      "write": false
+    }
+  },
+  "storage": {
+    "requiredConsolePreset": "仅创建者可读写",
+    "note": "数据库只经云函数访问；云存储中的人像和合影保持私有。"
+  }
+}

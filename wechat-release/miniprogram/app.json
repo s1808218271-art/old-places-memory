@@ -1,0 +1,41 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/editor/editor",
+    "pages/album/album",
+    "pages/profile/profile",
+    "pages/privacy/privacy"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#f2edde",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "旧址 · 好时光",
+    "backgroundColor": "#f2edde"
+  },
+  "tabBar": {
+    "color": "#695f52",
+    "selectedColor": "#b52c24",
+    "backgroundColor": "#f2edde",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "选风景"
+      },
+      {
+        "pagePath": "pages/editor/editor",
+        "text": "做合影"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "permission": {
+    "scope.camera": {
+      "desc": "仅在你主动拍照制作合影时使用摄像头"
+    }
+  }
+}

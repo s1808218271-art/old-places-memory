@@ -1,0 +1,9 @@
+{
+  "name": "old-places-wechat-release",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "check": "node tools/preflight.cjs",
+    "test": "node tests/service.test.cjs"
+  }
+}

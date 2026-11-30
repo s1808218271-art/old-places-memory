@@ -1,0 +1,1 @@
+const config=require('./config');App({globalData:{scene:null},onLaunch(){if(config.cloudEnv&&wx.cloud)wx.cloud.init({env:config.cloudEnv,traceUser:true})}});

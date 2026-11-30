@@ -1,0 +1,4 @@
+
+const fs=require('fs'),path=require('path');const root=path.resolve(__dirname,'..'),args=process.argv.slice(2),appid=args[args.indexOf('--appid')+1],env=args[args.indexOf('--env')+1];
+if(!args.includes('--appid')||!/^wx[0-9a-f]{16}$/i.test(appid)||!args.includes('--env')||! /^[a-z0-9-]{3,80}$/i.test(env)){console.error('用法：node tools/configure.cjs --appid wx开头的AppID --env 你的云环境ID');process.exit(2)}
+const project=JSON.parse(fs.readFileSync(path.join(root,'project.config.json'),'utf8'));project.appid=appid;fs.writeFileSync(path.join(root,'project.config.json'),JSON.stringify(project,null,2));fs.writeFileSync(path.join(root,'miniprogram/config.js'),"module.exports="+JSON.stringify({cloudEnv:env,functionName:'oldplaces',releaseChannel:'personal-tool',previewEnabled:false},null,2)+";\n");console.log('AppID及云环境已配置。未接收或写入AppSecret。');

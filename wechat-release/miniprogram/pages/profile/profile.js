@@ -1,0 +1,2 @@
+
+const api=require('../../lib/api');Page({data:{connected:false,error:''},async login(){try{if(!api.ready())throw Error('请先在开发者工具中设置云环境，再使用微信账号同步。');await api.login();this.setData({connected:true,error:''});wx.showToast({title:'微信账号已连接'})}catch(e){this.setData({error:e.message})}},album(){wx.navigateTo({url:'/pages/album/album'})},support(){wx.previewImage({current:'/assets/customer-wechat.jpg',urls:['/assets/customer-wechat.jpg']})},privacy(){wx.navigateTo({url:'/pages/privacy/privacy'})}});

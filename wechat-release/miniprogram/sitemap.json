@@ -1,0 +1,13 @@
+{
+  "desc": "用户私有作品不提供公开详情页",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "pages/home/home"
+    },
+    {
+      "action": "disallow",
+      "page": "*"
+    }
+  ]
+}

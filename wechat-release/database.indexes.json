@@ -1,0 +1,41 @@
+{
+  "op_works": [
+    {
+      "name": "owner_created",
+      "fields": [
+        {
+          "field": "uid",
+          "order": "asc"
+        },
+        {
+          "field": "createdAt",
+          "order": "desc"
+        }
+      ]
+    },
+    {
+      "name": "portrait_scene",
+      "fields": [
+        {
+          "field": "kind",
+          "order": "asc"
+        },
+        {
+          "field": "sceneId",
+          "order": "asc"
+        }
+      ]
+    }
+  ],
+  "op_favorites": [
+    {
+      "name": "owner",
+      "fields": [
+        {
+          "field": "uid",
+          "order": "asc"
+        }
+      ]
+    }
+  ]
+}

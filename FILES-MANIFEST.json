@@ -1,7 +1,7 @@
 {
-  "sourceCommit": "d24e7a7fe172b387fdc25b5ccfbd06029de1471f",
-  "fileCount": 264,
-  "totalBytes": 93367204,
+  "sourceCommit": "11adebdc819b511e7ea905e1718b4c5206ca2809",
+  "fileCount": 427,
+  "totalBytes": 102195697,
   "files": [
     {
       "path": ".gitignore",
@@ -935,8 +935,8 @@
     },
     {
       "path": "materials/community/README.md",
-      "bytes": 224,
-      "sha256": "f419eb5301951be825c84612be32f0d9482fd5dadcfccbbbab3bcfdbebe5052d"
+      "bytes": 227,
+      "sha256": "aa84e311208ab180063f1fff5bde19e86642f59bc1bc5b75c80d0fed5c06f11b"
     },
     {
       "path": "materials/research/commons-source-metadata.json",
@@ -1100,8 +1100,8 @@
     },
     {
       "path": "miniprogram/README.md",
-      "bytes": 1586,
-      "sha256": "2bee702445aaf394acd6e274a3b4dc95445754c72a2159440f3cba5ee308095d"
+      "bytes": 1757,
+      "sha256": "b2fe1002acc26ba166ef9148c910283416087aa3f42d8d91bf323990c83ae91d"
     },
     {
       "path": "package.json",
@@ -1110,18 +1110,18 @@
     },
     {
       "path": "README-original.md",
-      "bytes": 1271,
-      "sha256": "2d11bde3fbaf7714020faedd773f2adaf35d52a1bcd976ce5446763c5f45e121"
+      "bytes": 1604,
+      "sha256": "7fb2623e19716027d6a63d88b4d9708b77926c8db3f38ed5eadf19df751f2cae"
     },
     {
       "path": "README.md",
-      "bytes": 2197,
-      "sha256": "015f2b1eb252096e477acb1ffbb4d2043a317aa3d890c28833b03bfc3b7de3cb"
+      "bytes": 2785,
+      "sha256": "4be1ecafa516bac70d62063095daf0856dc803513831455728051bfef18ee169"
     },
     {
       "path": "SOURCE-PROVENANCE.json",
       "bytes": 351,
-      "sha256": "9385fca8d0602c9dbc70960400282ac7fc2fd33e2d721226a6a2c82c9650216c"
+      "sha256": "fcadceb2f12dcfc0808ea716f663c8f9055b3b772a71ad36ad0866bda9873a85"
     },
     {
       "path": "tools/backup-local-album.mjs",
@@ -1322,6 +1322,821 @@
       "path": "tools/verify-live-site.mjs",
       "bytes": 1891,
       "sha256": "8b7cc6a71d6fb49e3136289f145421fff586ad89187674c0d6f8ceb67c957ccd"
+    },
+    {
+      "path": "wechat-release/.gitignore",
+      "bytes": 102,
+      "sha256": "b5d2ea9bc2a2509f9b3e9741ec16149de3d3122ddc2d8fd70ca5e05f3f0fe485"
+    },
+    {
+      "path": "wechat-release/开始上线.md",
+      "bytes": 6667,
+      "sha256": "920edd6783a43c257a1492af9dbbf447b4f968c72f5e1f0cbc02d82187ddff64"
+    },
+    {
+      "path": "wechat-release/上线验收.md",
+      "bytes": 2613,
+      "sha256": "3e12b20f08b95c80233f10bb923d57f8efd0b684e93cc1d8c514e9a96c25ab4d"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/.env.example",
+      "bytes": 241,
+      "sha256": "3be3a0b729f7f3ec9e783115a004b9c78c8430a0877c190eba16c9856619cf27"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/cn-09.jpg",
+      "bytes": 117458,
+      "sha256": "e21992f6ba8129f1981cf638c6245d9b40c572bf8c3770607daf2ebb21ec7ad0"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/cn-sh-nanjing.jpg",
+      "bytes": 120974,
+      "sha256": "273302e7b0549b8c8f05a767c7d3ec09452a1b33aa6d574d58b78fbe4194eafc"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-102332119.jpg",
+      "bytes": 149693,
+      "sha256": "06175faa4477074a3b2336d341351510573de0a8e281bd78c19dacce0c60023c"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-10703602.jpg",
+      "bytes": 28963,
+      "sha256": "3915b84584df643f23cdf5103ba6efe9c995fabc5517c9410b5aa3ff34724dc3"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-115502587.jpg",
+      "bytes": 216092,
+      "sha256": "503653d476cca8a486d4fcf72b7a8223e675bf76b7fbaaf05c1e0934c0fe907d"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-115536323.jpg",
+      "bytes": 40802,
+      "sha256": "6d28fa2eb1f1eea1f8a42f787f78d3d2bda97317eec12a49f40acc4a16782e08"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-115546213.jpg",
+      "bytes": 169351,
+      "sha256": "3d43a75f80936695d38dcba70e515089110c2d1dcd50c0cfd0b1ba2bd515d952"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-115551990.jpg",
+      "bytes": 195681,
+      "sha256": "c2111473847e472207b0ca16f71342c105b47897c6c3cf29256663faf34af8ea"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-115552730.jpg",
+      "bytes": 209077,
+      "sha256": "a661ff7ff357c8fb13e228084ae6965cb1218d5f6a1bbfb18cb4543b595c0763"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-115554188.jpg",
+      "bytes": 160681,
+      "sha256": "17719780737db382d68fe91dcfb1161edffde1f63e99e3c03f003648d426e30d"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-1261413.jpg",
+      "bytes": 32697,
+      "sha256": "84189f6fdf9c686df7551075ce5a2ccc2cffc502947fee1382bb5fa59ae50796"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-128896001.jpg",
+      "bytes": 184029,
+      "sha256": "e568cec9f44011e8cabdd8f6a3b6b4c2e11f5059047f2c3fadc1672f9e40f423"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-135452642.jpg",
+      "bytes": 184599,
+      "sha256": "172609ac3423e5780c5b5ea102015db51b8872ab9f33d1d36a757e5b9ff80507"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-135453610.jpg",
+      "bytes": 172814,
+      "sha256": "f8bc41fea0380a9bbfa36b45b32e01e191002f6d7df71c006272777328e0c14c"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-14579398.jpg",
+      "bytes": 175181,
+      "sha256": "7ae60be4f1906a66e1c6856db341039585f98d4adc09ccf853e049f826439acc"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-154245422.jpg",
+      "bytes": 103083,
+      "sha256": "ae8ac43a2c1f06dfcdf8324248ede736f53c6861159664231c3488c42d1bfffc"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-154508240.jpg",
+      "bytes": 175987,
+      "sha256": "f7849af773a14f60988c9b8163ef3cd7b89db3ff90a7a1b0f79ff3d0bc1b149d"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-154510731.jpg",
+      "bytes": 249582,
+      "sha256": "f4c7da98147909ab2c3cf6383687cf6305014d3801b6e6cffd1451a912a4df40"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-154510739.jpg",
+      "bytes": 193389,
+      "sha256": "ece666bd44b0f47c8ce62780d896d5b3dbdc3f8141e904298525e3a3ffb008f1"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-156972292.jpg",
+      "bytes": 111330,
+      "sha256": "1fd43dd4cd7bf6efa3701bcaca4bbee8dc9b9314a72ed7e1477a7907a81669fa"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-157011643.jpg",
+      "bytes": 184346,
+      "sha256": "b3556c599182a5ce2c8f7618d4f13f4450e8df4838cd551ba238524a70209e8e"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-157017578.jpg",
+      "bytes": 119323,
+      "sha256": "17359d4a9c3612a56a2be1b63583e505d237127d9eacd933497485fda7ec7f8a"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-18279983.jpg",
+      "bytes": 150478,
+      "sha256": "7d7593222c1e1ac5971f03ded45cd88c53c8a3deaae32378586d4501d7930ca1"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-201074847.jpg",
+      "bytes": 207004,
+      "sha256": "a86a3db6b46b616c85b7217679d26a5d19a403264259fa581c412be7ef5bcdb5"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-27701773.jpg",
+      "bytes": 228558,
+      "sha256": "5668db95de501792f9ec82fb07fe947edbac234c2e5c93e667af0fa33edcf557"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-29522379.jpg",
+      "bytes": 55573,
+      "sha256": "2c0bfc57da6290771bb9e6570dcd15416b5334879db458c54e910d3b478e4025"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-30030335.jpg",
+      "bytes": 232779,
+      "sha256": "121cbe51bc727beb8fe7729f748968a6915cdf95dc7963542a66ac838015c1d2"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-30321796.jpg",
+      "bytes": 53634,
+      "sha256": "4e4f59f34cbcad102dc3d169a3c096e83547e78aad77a5fc2e02104cffe0218e"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-30321832.jpg",
+      "bytes": 106354,
+      "sha256": "82eab1c537b1f16c207b6cd1799f51a63bf29898131bce1dbd4f3f462556a8ce"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-30959543.jpg",
+      "bytes": 155199,
+      "sha256": "fd6ca03768439d7b44d3fd46d20954cbd1137347e4f10ded1a42b2ca19c7324c"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-31390838.jpg",
+      "bytes": 122915,
+      "sha256": "a16af9d46f00961c25a5854f4f2adad7543d2458afa8ec9f1ec80cc23bd3a3a7"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-31391082.jpg",
+      "bytes": 151416,
+      "sha256": "9ccaae985dec126a0814becc283c4c84eb1eddcc5958874285875d4b5b6d7ef1"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-35721291.jpg",
+      "bytes": 136393,
+      "sha256": "437d189675913d0e700be80fea0941ba8d0a8968ac35c7566080029e7b3e0014"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-5337548.jpg",
+      "bytes": 88363,
+      "sha256": "29fffc9ae424e954fe7fe03f426a6874d83e419d24c18712f9a7d82e9501ef48"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-5337549.jpg",
+      "bytes": 88135,
+      "sha256": "96dcf319efa3af85eeac43267a37f80ea7af8a68aeeeaa90846bef1d5af5c652"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-5416682.jpg",
+      "bytes": 126705,
+      "sha256": "ea7a2c023344fc9c2ba6ae0353b0f13e50b8428573605e3ae8bc6617bbeb222a"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-60374780.jpg",
+      "bytes": 155786,
+      "sha256": "43da55fc0ad13271fb0d3896aaed3681532394118cb665646f609ad9c60280a5"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-61383808.jpg",
+      "bytes": 288951,
+      "sha256": "631cb024c231f65fc65096379919cb9924409aadae4dc41c71ab3599c7121827"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-6616570.jpg",
+      "bytes": 28504,
+      "sha256": "ecd2f9c8f1b6a52b54b3789ed403b72d88c6b160479245e627b0b90af993372d"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-66433665.jpg",
+      "bytes": 90843,
+      "sha256": "49ad4c117273ca987aac3fab5178cc044e9f33cb66ee042349512fac5339c952"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-66458625.jpg",
+      "bytes": 87734,
+      "sha256": "42339968835f4b717197106fb0e2cee788b1a694dd94c8f5362c3c424ba91006"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-6891671.jpg",
+      "bytes": 198254,
+      "sha256": "f5bbaa28a5a073fb0591e6b94fcf2c2b250e7d2b45d288c56fc2076c6910d956"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-69744554.jpg",
+      "bytes": 207154,
+      "sha256": "00d55290d95190b17ff851edac289cf5c292163206043b33c75dfac5f7e7747e"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-75757488.jpg",
+      "bytes": 112107,
+      "sha256": "e6c6ec1ecfc28eceaffba9ebbfb61f0e132c4f6deea8562c920412fd40185f2e"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-75928593.jpg",
+      "bytes": 233180,
+      "sha256": "a9eb716af3a58e48b97c143684610caa545ca48256860dfc2e78b8ec4bc2f8d6"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-7694940.jpg",
+      "bytes": 70453,
+      "sha256": "08a76012c14e185d70a960b553690e33ba7399f3654b7892519f186984f83ec2"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-84748701.jpg",
+      "bytes": 136259,
+      "sha256": "77973fc0c021c658c90fa608bb5da85e7dce0ed4e43a66f7d3080d6df38aaf91"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-85765651.jpg",
+      "bytes": 219127,
+      "sha256": "56bb5cc30fd1e84d2499c496d72234c00914b87afdaebf81fe1ffae89e74e8c1"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-87174160.jpg",
+      "bytes": 165683,
+      "sha256": "7b706beb652e6cc8a2f30f95c14a1614fd4f3fd33a2cf8b25bc538d992d79bd9"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-87687222.jpg",
+      "bytes": 220783,
+      "sha256": "d0df05664333b63a4e1da09ce2613d05755c24e185e5e612e74fd2e4e7751d2c"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-90536124.jpg",
+      "bytes": 148612,
+      "sha256": "a49b3abf3f41c6ec4790a111773596ca2be177cdccdb3dfe6f492f5c6494058a"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-90541516.jpg",
+      "bytes": 126959,
+      "sha256": "2f7dd3044e04c99aa4cd43502e234328e1ab78334c982127912c4c578a711ed8"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-98002228.jpg",
+      "bytes": 133021,
+      "sha256": "3360d727e76efae7fa20c8ad1a9799d1d19b5339c6f47a98492f6f7735b6fa81"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-98002656.jpg",
+      "bytes": 79622,
+      "sha256": "a2038347ac7955621d466af852bc525ba7f9392bbdb9eb308ef27c8831641c43"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/history-98530768.jpg",
+      "bytes": 127441,
+      "sha256": "813993a88b86c72b688d9ab9c7f06d37201dc43b44ce9a64f6aba2260efadb13"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog-assets/LICENSES.json",
+      "bytes": 18952,
+      "sha256": "26319f71576bf1f0f012080eb6342a185d70ab46e56103d7607e4a76461235c1"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/catalog.json",
+      "bytes": 72784,
+      "sha256": "8a14cbd224938a89c44c94906cacb4dd43c660921cafaf24b99552c1cdfbdf48"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/config.json",
+      "bytes": 44,
+      "sha256": "3c2c136ea1814b94b7b054d26bbb9072ea4c538d319c91a0808de144af12fc2f"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/index.js",
+      "bytes": 4027,
+      "sha256": "3ab247f14a05b5ee6a4affdbe13ed5e6450fd88a10ed1dbf605d91bdbd6a851b"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/package.json",
+      "bytes": 179,
+      "sha256": "f5714a831ad5ac1fb6f1c6756f7d0ba9523883fe73ea0a2bce0381a39c25918b"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/segment.js",
+      "bytes": 2223,
+      "sha256": "0f68a8fae26184699cf1cb9bc50a740045bb1fe27759169f8de464a0c8b556e1"
+    },
+    {
+      "path": "wechat-release/cloudfunctions/oldplaces/service.js",
+      "bytes": 5056,
+      "sha256": "fc524d02ec9f84f2dc392dd6fa9bd4716bbe5d2a5bf4a33a2ff40ab3eac63708"
+    },
+    {
+      "path": "wechat-release/database.indexes.json",
+      "bytes": 618,
+      "sha256": "d876b4dbb58a70e90704668d2f50b99c06f89bba5af31b04666be8b8d4b7ef63"
+    },
+    {
+      "path": "wechat-release/database.rules.json",
+      "bytes": 468,
+      "sha256": "395b772dc678eb1c1bc8d04c054e20b32f15360076864c39a9ef70e1df996721"
+    },
+    {
+      "path": "wechat-release/miniprogram/app.js",
+      "bytes": 157,
+      "sha256": "cc75e2ba1cf730060f9e298a84df7fa517bfedf3678e5a1907f117ab2c44df2a"
+    },
+    {
+      "path": "wechat-release/miniprogram/app.json",
+      "bytes": 903,
+      "sha256": "1d3441eacbbc05734ca21a64083511cb7b68ab605e9bee79ce84457d8d328a27"
+    },
+    {
+      "path": "wechat-release/miniprogram/app.wxss",
+      "bytes": 2698,
+      "sha256": "ea97d65b1049f5cfad550026f86b9dff40176bfae2cd472e58e3ed1eedfe97aa"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/customer-wechat.jpg",
+      "bytes": 165542,
+      "sha256": "04bd3b2474e0948aa1af8c68d1fe9fd9934af152a368c81903d70a5c4714f3c9"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/cn-09.jpg",
+      "bytes": 6198,
+      "sha256": "f21327a4d254aba07ef6da2db8b51c2752ed81b767e80901d2e50d66c8bc0165"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/cn-sh-nanjing.jpg",
+      "bytes": 8663,
+      "sha256": "f8ab4689767fd05b74655f788eb873fe5ebbe3a0fe78b525175ec56b951a5a5c"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-102332119.jpg",
+      "bytes": 8913,
+      "sha256": "d2323ba710bd24008c7e04b5f4e1c73159ba6f0a1213789d8b2c6b328c79c38d"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-10703602.jpg",
+      "bytes": 6058,
+      "sha256": "fda611b09c3b24a20f8a7a298cf447112f7f3d39c3dc34ebcef4420eef3d9a4a"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-115502587.jpg",
+      "bytes": 8667,
+      "sha256": "e326facdd8523a2fdeaec536f1555572d05daecad15d6adb270b44bbc95bc947"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-115536323.jpg",
+      "bytes": 2619,
+      "sha256": "6f071eb6ebe9d7aa34b8fd8fa4c92232b4fc279aaecf3da2c26f83cc8ae153a1"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-115546213.jpg",
+      "bytes": 8700,
+      "sha256": "97d48dac08a7d1cc7a929213c72a3aa3ddc71751fdd572fac7ee2a4d913177e3"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-115551990.jpg",
+      "bytes": 7470,
+      "sha256": "56dab68f2459dd3cef42a8102ea09f21d545af12745dcb87bf085382fb308cfb"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-115552730.jpg",
+      "bytes": 8660,
+      "sha256": "176e7a4504e1f0a36f6a18abcb72566f4495b0a93247c0362b0d17893010ff6b"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-115554188.jpg",
+      "bytes": 6401,
+      "sha256": "cd59b933323999d5eeb1bb200d649e2fa8cbff04d71192e5fe3efe48026d867e"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-1261413.jpg",
+      "bytes": 6840,
+      "sha256": "2da7e0d0350011e8fad99f641d844e0819dec31d042ed46292408cc2c86957df"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-128896001.jpg",
+      "bytes": 8316,
+      "sha256": "026d145594360177d554688636c27e0cce40330ac9f703a7fe84390882b1dfb0"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-135452642.jpg",
+      "bytes": 6304,
+      "sha256": "d1df040b9ce89b47687e72fdf05b43c0a60c500d940f40d151c4c3059377c81b"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-135453610.jpg",
+      "bytes": 7011,
+      "sha256": "437d8b86859ac4c0d4a47aa262ca5179d30ecb126ad5e4d5fbe8aac780858361"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-14579398.jpg",
+      "bytes": 9857,
+      "sha256": "b3cd8f8c71355715e1574bd4c535267b3a2bc35339915e1b15fb1ebf3b2e3b39"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-154245422.jpg",
+      "bytes": 5952,
+      "sha256": "b1e79e50092820b470da741d1d44a2daee2ed0374b5cd1ed723bf18e26f44574"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-154508240.jpg",
+      "bytes": 8088,
+      "sha256": "4334e4cb04b729b986cff458ef088a5e2b9474a302b85ce136c9b5c6242c7f35"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-154510731.jpg",
+      "bytes": 10619,
+      "sha256": "be46b04b55532ec76c5d880dc8a202da96738bc67e7ac128b26ca8a411379ead"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-154510739.jpg",
+      "bytes": 9626,
+      "sha256": "18d6ce37817df4967bf70c47665d8a20bc2f1b322e8ca596263271eb906a9c8e"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-156972292.jpg",
+      "bytes": 5263,
+      "sha256": "56c087c82e21bf56c11d6cabbff8c506fc8600e353c130b95d924285ab708959"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-157011643.jpg",
+      "bytes": 8366,
+      "sha256": "673c930a27b87b80f1186e70d01978e5a12d463f8970fb2a6f3703630bc13fba"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-157017578.jpg",
+      "bytes": 4239,
+      "sha256": "f4667821e7a4415866351134441d00261050fdc4a941c1b1d4ee4c10ff9b0b11"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-18279983.jpg",
+      "bytes": 9363,
+      "sha256": "a269d534a13817d97b9d7a802392925e4933ea56454de6f92a236fd8d9864ac7"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-201074847.jpg",
+      "bytes": 9938,
+      "sha256": "e915e0dbe0141f3bd8b075443c63177e281629b28d5469887557f57e409d16bb"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-27701773.jpg",
+      "bytes": 9991,
+      "sha256": "49818d3f6f37f1a47ed7b9db2ed7b27c8ba21e0ea8ce7fdf2b6c06af62690af9"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-29522379.jpg",
+      "bytes": 6750,
+      "sha256": "f9101c18a5febce9adcd67b6ed946116744e06cb344e49b0da81ed87ef28ab8c"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-30030335.jpg",
+      "bytes": 10135,
+      "sha256": "4666d52261a1f1528437d71d24d8e099110ec77231db961c4abb8fb49b5f335e"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-30321796.jpg",
+      "bytes": 4122,
+      "sha256": "a92c193608739b1183bbd9bf77c641cf0324e17e365df77a313de0260837735f"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-30321832.jpg",
+      "bytes": 7376,
+      "sha256": "72facef0277bb279a461944813f74d3957eeff590fb7541c59d5beaeb93d3fe9"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-30959543.jpg",
+      "bytes": 6920,
+      "sha256": "5051034278a77b5effadc14ba986bc4b3c1b1543e4ca50824dc37068c2c6e45a"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-31390838.jpg",
+      "bytes": 5414,
+      "sha256": "0179d609eac9c81e2b06cc24d7d930960b2a261f0d3b4ea8c32569eb348eb763"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-31391082.jpg",
+      "bytes": 6388,
+      "sha256": "34dad6704e0c9c1e0e77c0da40c55fcf58698da9702f23bea9ded80be2b46205"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-35721291.jpg",
+      "bytes": 5585,
+      "sha256": "a6a970956f6dc0109b9f020a21423582727589e1a5677a67e576b0b450d9204d"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-5337548.jpg",
+      "bytes": 7896,
+      "sha256": "77c8907ab0a4152f94eaa7fdf4d73ec4554573f51b0751830924431b3adb25e3"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-5337549.jpg",
+      "bytes": 8638,
+      "sha256": "31af0b57fc8f9afa1fb7f632e00e0af9b2132354504911c7384018cf7fb3599e"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-5416682.jpg",
+      "bytes": 6934,
+      "sha256": "5e9047a4617cb1a1c3ca499ee7834371f7b71ed724076fdfe1ef4aaaea237abe"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-60374780.jpg",
+      "bytes": 7983,
+      "sha256": "d7537c94783887d4106de92b10c69d821056b7d91f789c134966096a2ba3bda4"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-61383808.jpg",
+      "bytes": 7977,
+      "sha256": "f037268e9ce7bbd4d7bf5dd085b259a66425b8e02b73359d0562c85c1763ab3b"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-6616570.jpg",
+      "bytes": 4791,
+      "sha256": "89166aa2fc8f9f817b817f0d818dab335b584ae4248cc3410479cb1d13aaae1b"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-66433665.jpg",
+      "bytes": 7510,
+      "sha256": "d86839ad2bf52e2e2512dda7995d2a0e0432939ab2a8cb8356f827fb21efec5a"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-66458625.jpg",
+      "bytes": 5481,
+      "sha256": "32996b908a95b95a53a079690151ad8795aeeb045133578f9ea4c053ba437b6a"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-6891671.jpg",
+      "bytes": 9303,
+      "sha256": "0f11541d08ce631c2f3b5187738281bfea044275764df51686ebf27a6294e55f"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-69744554.jpg",
+      "bytes": 7356,
+      "sha256": "ea0e90224dee4b64a142941bbb7f2ce0ba4b5f6a75bddd38f063176d8a4d48fd"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-75757488.jpg",
+      "bytes": 5373,
+      "sha256": "3493c95564e210ae6ee35b6d981de25950bad23b4ee78e7793d9db2b4f751ff1"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-75928593.jpg",
+      "bytes": 8422,
+      "sha256": "7efd20dba94747e17b9746117ccbf3760600d40104bcaa9d519ca05f6ea4868f"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-7694940.jpg",
+      "bytes": 11712,
+      "sha256": "7bdd89efd88aaf1bc3f71e4a6b957277523da4be974102ff57accecc60b48974"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-84748701.jpg",
+      "bytes": 7216,
+      "sha256": "735c718804989389c1d560bd45b389f1e9d5bf6b355abb903fbb1154aafbb497"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-85765651.jpg",
+      "bytes": 6433,
+      "sha256": "4eefe2c50a707840b1a7c526d9a250492cd56011ebf807b5167a8bb31b5681bd"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-87174160.jpg",
+      "bytes": 5762,
+      "sha256": "2a637757a0c26ad08407c4474cb6f47b778d526c8e7cb7f42496578e239a020b"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-87687222.jpg",
+      "bytes": 7270,
+      "sha256": "6020527721d34816821be026fd03cd67e8bbebb9f4edc04290100a56c0853bcc"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-90536124.jpg",
+      "bytes": 7263,
+      "sha256": "2c8055ed622eae6aa65a2b5737e6e11eda8b09f92b0efe8a6133b2af02834c51"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-90541516.jpg",
+      "bytes": 6578,
+      "sha256": "02a207d67e37ca9c6134d0f7479d04d9eb29452d9bbf8f84b29c885b56430f63"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-98002228.jpg",
+      "bytes": 4558,
+      "sha256": "0dca51ce7a9aa52216f7f9d004d31c7d8be472c4d638ddab6a8b02b990003be3"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-98002656.jpg",
+      "bytes": 3583,
+      "sha256": "8bd49714ba1b5925ec0b8b6ec6ef0ff1731688e6b493f30a8069d0a00abe3d48"
+    },
+    {
+      "path": "wechat-release/miniprogram/assets/scenes/history-98530768.jpg",
+      "bytes": 6441,
+      "sha256": "ce8a4e1528cb14189aeb967b25a1e6d0ec571190a37de8ef2f4c23244dab9ffa"
+    },
+    {
+      "path": "wechat-release/miniprogram/catalog.js",
+      "bytes": 62392,
+      "sha256": "5e94022235ce066ddad325518a8f966aa812b35c85488ed26f479adacbb982cb"
+    },
+    {
+      "path": "wechat-release/miniprogram/config.js",
+      "bytes": 106,
+      "sha256": "8c115580f4518b0b820e1aed4b3374ae5ff9563975f7600deb25f392c147c734"
+    },
+    {
+      "path": "wechat-release/miniprogram/lib/api.js",
+      "bytes": 4896,
+      "sha256": "3a280be2f0f39b684281b20efedce839ccd2ac8e08d08dfdfa807a8396201ece"
+    },
+    {
+      "path": "wechat-release/miniprogram/lib/canvas.js",
+      "bytes": 3655,
+      "sha256": "04c0265df47b6a09a13eff10376232ffcde36a394c6df7ad8a4dc50dee9e311c"
+    },
+    {
+      "path": "wechat-release/miniprogram/lib/essay-memory.js",
+      "bytes": 5192,
+      "sha256": "555f49c3ebdde8196d35fdbac3224c82558c84a47a4f2ca3dfabb8513443875b"
+    },
+    {
+      "path": "wechat-release/miniprogram/lib/hash.js",
+      "bytes": 1660,
+      "sha256": "122cb8f3b9925fc454b43137f41e96a0b7d9dccb60957d2b2ca52aa0bbadb24b"
+    },
+    {
+      "path": "wechat-release/miniprogram/lib/prose.js",
+      "bytes": 4241,
+      "sha256": "117d9f44fccbf954ca52113c523dbcfc58111a240b14ef6ac3f39abb1d09cd1d"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/album/album.js",
+      "bytes": 3010,
+      "sha256": "4918a7b9267ff959b5b263f577ce9a9a7e0517db26b61e29c41056bcc89c5c31"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/album/album.json",
+      "bytes": 52,
+      "sha256": "2a62e9d38ef00e0734de10dd690f9c97f38a2d4fb1bf8a5a8ca1395ec1f4805c"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/album/album.wxml",
+      "bytes": 1179,
+      "sha256": "86600643993f9565838d2a17292a0278593feadfabf6901651fc859808b0cb8b"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/album/album.wxss",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/editor/editor.js",
+      "bytes": 6065,
+      "sha256": "973b73a4ebbf1336219d0ab39133b3b86764d41b09108f6ec7f0476abf539d11"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/editor/editor.json",
+      "bytes": 52,
+      "sha256": "b3fddd2d03b6344b7ad31f275502af438f5333a0f343073801f71b6175f30ae1"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/editor/editor.wxml",
+      "bytes": 4172,
+      "sha256": "5dcec1a6a0d01ac3c56bcba30ce174e7f49395cb748b609c5a8d3d54fe74b81c"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/editor/editor.wxss",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/home/home.js",
+      "bytes": 1556,
+      "sha256": "8c85bd6c0e8dfe49afd5cbe55a46e41a9ead69aac19178177ef9f70bda82efac"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/home/home.json",
+      "bytes": 53,
+      "sha256": "f37264d1b72f6a0b4c9651304ba5fc2c9057df404116dae3088886d19b459cea"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/home/home.wxml",
+      "bytes": 1469,
+      "sha256": "91b209a03a84cfcfd4f0e85b589ac4ac00b15bef125cf39b9932172d80d13b4b"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/home/home.wxss",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/privacy/privacy.js",
+      "bytes": 760,
+      "sha256": "608371d8cb519ac28ee0ad8041781fb5a1b4ee965641f1f675bdfee63e3f9450"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/privacy/privacy.json",
+      "bytes": 55,
+      "sha256": "e92d6ec1c144785a1da77f92249038b6494b2c190d1a7d2d71c1547df24e4812"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/privacy/privacy.wxml",
+      "bytes": 1261,
+      "sha256": "dca012583c4338d594c15b800e002e185a0002829c3b65889b12a3bf884bd04d"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/privacy/privacy.wxss",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/profile/profile.js",
+      "bytes": 562,
+      "sha256": "9906a1a8a6c79ac9dc259193ca639ed3e29d3ad084cd1bf41d83a890e8eece6a"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/profile/profile.json",
+      "bytes": 49,
+      "sha256": "2840ea1f0c1509c494f82449043745bca00419c4e245827807a3e5396c62c27c"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/profile/profile.wxml",
+      "bytes": 508,
+      "sha256": "e57f0adbeceeee9410c0b4cd2973c5521dbcb7ea9661e694fa6ff09cb8b38bbc"
+    },
+    {
+      "path": "wechat-release/miniprogram/pages/profile/profile.wxss",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wechat-release/miniprogram/sitemap.json",
+      "bytes": 204,
+      "sha256": "57234eafc797226522e904637ebb51dfff875d40520fa35424e7a08cfea379aa"
+    },
+    {
+      "path": "wechat-release/package.json",
+      "bytes": 185,
+      "sha256": "3782416e559927fffa3e970b5579d620b3c071f260472f042e7fe05a6608b9c2"
+    },
+    {
+      "path": "wechat-release/preflight-production-report.json",
+      "bytes": 573,
+      "sha256": "36d177b6e4bb7256d282b7aee1d96513f8ecd249e6eccde69f450297649363dd"
+    },
+    {
+      "path": "wechat-release/preflight-report.json",
+      "bytes": 448,
+      "sha256": "4e5d7a534e6403f3e0092526a897037acc3c79ac9b2b34026dadd6519b5a4fb8"
+    },
+    {
+      "path": "wechat-release/project.config.json",
+      "bytes": 568,
+      "sha256": "2618ccab62705397a3061281d4403d6e7a7c2ff92525a33e3fa43326d4c0c37f"
+    },
+    {
+      "path": "wechat-release/tests/service.test.cjs",
+      "bytes": 6086,
+      "sha256": "e9f396248bd1cc62704a8bd852a04a4543addde842cb6e3ff96818ba43436877"
+    },
+    {
+      "path": "wechat-release/tools/configure.cjs",
+      "bytes": 893,
+      "sha256": "3ac2235da9164c25c6a91338c29d300431dc8ad02550c031610ace0ebaaeecd5"
+    },
+    {
+      "path": "wechat-release/tools/preflight.cjs",
+      "bytes": 2674,
+      "sha256": "64919b9f0a22bab57b6e844c8be25ebf5b705530d29f24499ef2c689c0b32f6d"
+    },
+    {
+      "path": "wechat-release/WORKBUDDY-接手指令.txt",
+      "bytes": 1145,
+      "sha256": "d96decf4aa464bcb4a2c59321c9fbb7b99948de1053c914e04e4b48e059157c4"
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "status": "blocked",
+  "mainPackageBytes": 671741,
+  "mainPackageFiles": 87,
+  "photos": 55,
+  "regions": 30,
+  "issues": [
+    "需要填写你的真实AppID，当前为游客预览",
+    "需要创建并填写云环境ID",
+    "正式发布前必须关闭开发预览模式"
+  ],
+  "warnings": [
+    "需要填写你的真实AppID，当前为游客预览",
+    "需要创建并填写云环境ID",
+    "正式发布前必须关闭开发预览模式"
+  ],
+  "nativeDevToolsCompiled": false,
+  "deviceTested": false,
+  "cloudDeployed": false,
+  "reviewApproved": false
+}

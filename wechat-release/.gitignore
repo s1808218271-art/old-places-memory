@@ -1,0 +1,6 @@
+.env*
+!.env.example
+project.private.config.json
+node_modules/
+cloudfunctions/*/node_modules/
+qa-*.png
