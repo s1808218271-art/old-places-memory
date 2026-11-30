@@ -1,6 +1,6 @@
 # 旧址 · Old Places
 
-完整网站源码与素材的私有备份。完整工程版本：11adebdc819b511e7ea905e1718b4c5206ca2809
+完整网站源码与素材的私有备份。完整工程版本：0a951a003c147c6b4bad8255bf13a7e06e4d58b7
 
 原站：https://old-places-memory.shijinjian.chatgpt.site/
 

@@ -1,7 +1,7 @@
 {
-  "sourceCommit": "11adebdc819b511e7ea905e1718b4c5206ca2809",
-  "fileCount": 427,
-  "totalBytes": 102195697,
+  "sourceCommit": "0a951a003c147c6b4bad8255bf13a7e06e4d58b7",
+  "fileCount": 428,
+  "totalBytes": 102197991,
   "files": [
     {
       "path": ".gitignore",
@@ -1116,12 +1116,12 @@
     {
       "path": "README.md",
       "bytes": 2785,
-      "sha256": "4be1ecafa516bac70d62063095daf0856dc803513831455728051bfef18ee169"
+      "sha256": "c021e61757e4396f34aec4b2d11737e2d11140439a9c14591ef47e340d056e0a"
     },
     {
       "path": "SOURCE-PROVENANCE.json",
       "bytes": 351,
-      "sha256": "fcadceb2f12dcfc0808ea716f663c8f9055b3b772a71ad36ad0866bda9873a85"
+      "sha256": "84f45a57ed538ebe4949944f909b86f59027fd577cf15e1cbdccf905f1cfafb5"
     },
     {
       "path": "tools/backup-local-album.mjs",
@@ -1970,8 +1970,8 @@
     },
     {
       "path": "wechat-release/miniprogram/lib/api.js",
-      "bytes": 4896,
-      "sha256": "3a280be2f0f39b684281b20efedce839ccd2ac8e08d08dfdfa807a8396201ece"
+      "bytes": 5011,
+      "sha256": "48e5e4c2218c8455b4b2496d1e869b68defaa81731c5529f2d183e08868470fe"
     },
     {
       "path": "wechat-release/miniprogram/lib/canvas.js",
@@ -2015,8 +2015,8 @@
     },
     {
       "path": "wechat-release/miniprogram/pages/editor/editor.js",
-      "bytes": 6065,
-      "sha256": "973b73a4ebbf1336219d0ab39133b3b86764d41b09108f6ec7f0476abf539d11"
+      "bytes": 6995,
+      "sha256": "908b91d89d30ec7500b02c5a7a59bcb9a4839d90f7e3ff2cbed27e9965a29c09"
     },
     {
       "path": "wechat-release/miniprogram/pages/editor/editor.json",
@@ -2106,12 +2106,12 @@
     {
       "path": "wechat-release/preflight-production-report.json",
       "bytes": 573,
-      "sha256": "36d177b6e4bb7256d282b7aee1d96513f8ecd249e6eccde69f450297649363dd"
+      "sha256": "9dade8e8a2e94a90537b76396b28b45448344a94f8b7f3c00b2c9f0f423424e1"
     },
     {
       "path": "wechat-release/preflight-report.json",
       "bytes": 448,
-      "sha256": "4e5d7a534e6403f3e0092526a897037acc3c79ac9b2b34026dadd6519b5a4fb8"
+      "sha256": "8c3c50cf65c48bebcc90303b0105faff232c4f71784e00e04b985ed7b227f045"
     },
     {
       "path": "wechat-release/project.config.json",
@@ -2119,9 +2119,14 @@
       "sha256": "2618ccab62705397a3061281d4403d6e7a7c2ff92525a33e3fa43326d4c0c37f"
     },
     {
+      "path": "wechat-release/tests/editor-state.test.cjs",
+      "bytes": 1150,
+      "sha256": "18400a76cc901b416c69a40fe182d151104ebc8341eefb53e414af382803c867"
+    },
+    {
       "path": "wechat-release/tests/service.test.cjs",
-      "bytes": 6086,
-      "sha256": "e9f396248bd1cc62704a8bd852a04a4543addde842cb6e3ff96818ba43436877"
+      "bytes": 6185,
+      "sha256": "c1544f4b1471e8c2113535dc94316930da6e2a42f912372f5a2db984ac7f9b4f"
     },
     {
       "path": "wechat-release/tools/configure.cjs",

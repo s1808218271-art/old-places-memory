@@ -1,5 +1,5 @@
 
-const assert=require('node:assert/strict'),{createHash}=require('node:crypto'),{PNG}=require('pngjs'),{createService,digest}=require('../cloudfunctions/oldplaces/service'),{sha256}=require('../miniprogram/lib/hash'),catalog=require('../cloudfunctions/oldplaces/catalog.json'),{captions}=require('../miniprogram/lib/prose'),{tone}=require('../miniprogram/lib/canvas');
+const assert=require('node:assert/strict'),{createHash}=require('node:crypto'),{PNG}=(function(){try{return require('pngjs')}catch{return require('../cloudfunctions/oldplaces/node_modules/pngjs')}})(),{createService,digest}=require('../cloudfunctions/oldplaces/service'),{sha256}=require('../miniprogram/lib/hash'),catalog=require('../cloudfunctions/oldplaces/catalog.json'),{captions}=require('../miniprogram/lib/prose'),{tone}=require('../miniprogram/lib/canvas');
 for(const text of['','abc','我自己的照片']){const b=Buffer.from(text);assert.equal(sha256(b),createHash('sha256').update(b).digest('hex'))}
 const png=new PNG({width:3,height:4});png.data.fill(180);const bytes=PNG.sync.write(png),uidA=digest('wechat-a').slice(0,32),uidB=digest('wechat-b').slice(0,32),ctxA={OPENID:'wechat-a'},ctxB={OPENID:'wechat-b'},works=new Map(),blob=new Map(),profiles=new Map(),quota=new Map();
 const file=(uid,name)=>'cloud://env.bucket/private/'+uid+'/'+name;
