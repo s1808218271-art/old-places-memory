@@ -1,0 +1,14 @@
+{
+  "region": "hosted-preview",
+  "auth": {
+    "provider": "chatgpt",
+    "signInPath": "/signin-with-chatgpt?return_to=%2F",
+    "signOutPath": "/signout-with-chatgpt?return_to=%2F"
+  },
+  "ai": {
+    "restoration": false,
+    "segmentation": true,
+    "imageGeneration": false
+  },
+  "uploads": "browser-only"
+}

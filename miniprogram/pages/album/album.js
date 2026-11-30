@@ -1,0 +1,1 @@
+const api=require('../../lib/api');Page({data:{works:[],error:''},async onShow(){try{await api.login();const items=await api.request('/api/works');const works=await Promise.all(items.map(async item=>({...item,image:await api.privateImage(item.id)})));this.setData({works})}catch(e){this.setData({error:e.message})}},pay(){wx.navigateTo({url:'/pages/order/order?product=album'})}});

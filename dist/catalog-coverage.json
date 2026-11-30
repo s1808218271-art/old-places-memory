@@ -1,0 +1,184 @@
+{
+  "updatedAt": "2026-11-29T08:31:56.214Z",
+  "total": 103,
+  "historical": 55,
+  "regionsWithHistory": 30,
+  "regions": [
+    {
+      "province": "北京",
+      "all": 6,
+      "historical": 4
+    },
+    {
+      "province": "天津",
+      "all": 3,
+      "historical": 2
+    },
+    {
+      "province": "河北",
+      "all": 3,
+      "historical": 1
+    },
+    {
+      "province": "山西",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "内蒙古",
+      "all": 5,
+      "historical": 3
+    },
+    {
+      "province": "辽宁",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "吉林",
+      "all": 3,
+      "historical": 2
+    },
+    {
+      "province": "黑龙江",
+      "all": 3,
+      "historical": 2
+    },
+    {
+      "province": "上海",
+      "all": 4,
+      "historical": 3
+    },
+    {
+      "province": "江苏",
+      "all": 6,
+      "historical": 4
+    },
+    {
+      "province": "浙江",
+      "all": 7,
+      "historical": 6
+    },
+    {
+      "province": "安徽",
+      "all": 6,
+      "historical": 3
+    },
+    {
+      "province": "福建",
+      "all": 3,
+      "historical": 1
+    },
+    {
+      "province": "江西",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "山东",
+      "all": 3,
+      "historical": 2
+    },
+    {
+      "province": "河南",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "湖北",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "湖南",
+      "all": 2,
+      "historical": 0
+    },
+    {
+      "province": "广东",
+      "all": 4,
+      "historical": 2
+    },
+    {
+      "province": "广西",
+      "all": 2,
+      "historical": 0
+    },
+    {
+      "province": "海南",
+      "all": 2,
+      "historical": 0
+    },
+    {
+      "province": "重庆",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "四川",
+      "all": 3,
+      "historical": 1
+    },
+    {
+      "province": "贵州",
+      "all": 2,
+      "historical": 0
+    },
+    {
+      "province": "云南",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "西藏",
+      "all": 3,
+      "historical": 2
+    },
+    {
+      "province": "陕西",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "甘肃",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "青海",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "宁夏",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "新疆",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "香港",
+      "all": 5,
+      "historical": 3
+    },
+    {
+      "province": "澳门",
+      "all": 2,
+      "historical": 1
+    },
+    {
+      "province": "台湾",
+      "all": 2,
+      "historical": 1
+    }
+  ],
+  "missingHistory": [
+    "湖南",
+    "广西",
+    "海南",
+    "贵州"
+  ]
+}

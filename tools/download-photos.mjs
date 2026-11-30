@@ -1,0 +1,5 @@
+import fs from 'node:fs/promises';
+const a=JSON.parse(await fs.readFile('dist/assets/photos.json','utf8'));
+await Promise.all(a.map(async p=>{let u=new URL(p.url);u.search='';u.hostname='thumb.wikimedia.org';if(!u.pathname.includes('/thumb/')){const file=u.pathname.split('/').pop();u.pathname=u.pathname.replace('/commons/','/commons/thumb/')+'/1280px-'+file}try{let r=await fetch(u);if(!r.ok)throw Error(r.status);await fs.writeFile(`dist/assets/photos/${p.id}.jpg`,Buffer.from(await r.arrayBuffer()));p.local=`./assets/photos/${p.id}.jpg`;console.log(p.id,'saved')}catch(e){console.log(p.id,e.message)}}));
+const names={'7446935':'上海街头，1930','11429790':'南京路的日常','18501951':'老上海的有轨电车','51232995':'走过南京路','25140660':'杭州湾至钱塘江旧地图','303503':'巴黎，世纪之交','303523':'特罗卡德罗的旧日风景','4377384':'康尼岛的夜晚','4865538':'纽约，茂比利街','25635037':'第四十二街的剧院'};
+const keep=a.filter(p=>p.local&&!['4929679','44805062','171480201'].includes(p.id)).map(p=>({...p,title:names[p.id]||p.title}));await fs.writeFile('dist/assets/photos.json',JSON.stringify(keep,null,2));console.log('usable',keep.length);

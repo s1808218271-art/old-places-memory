@@ -1,0 +1,16 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE IF NOT EXISTS scenes(id TEXT PRIMARY KEY,province TEXT NOT NULL,city TEXT NOT NULL,place TEXT NOT NULL,year_from INTEGER,year_to INTEGER,year_verified INTEGER NOT NULL DEFAULT 0,available INTEGER NOT NULL,content_json TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS users(id TEXT PRIMARY KEY,openid TEXT UNIQUE NOT NULL,display_name TEXT NOT NULL,role TEXT NOT NULL DEFAULT 'user' CHECK(role IN ('user','admin')),created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS sessions(token_hash TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),expires_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS assets(id TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),scene_id TEXT NOT NULL REFERENCES scenes(id),image_hash TEXT NOT NULL,image BLOB NOT NULL,caption TEXT NOT NULL,captions_json TEXT NOT NULL,created_at TEXT NOT NULL,UNIQUE(user_id,image_hash));
+CREATE TABLE IF NOT EXISTS favorites(user_id TEXT NOT NULL REFERENCES users(id),scene_id TEXT NOT NULL REFERENCES scenes(id),PRIMARY KEY(user_id,scene_id));
+CREATE TABLE IF NOT EXISTS orders(id TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),product TEXT NOT NULL CHECK(product IN ('portrait','album')),amount_fen INTEGER NOT NULL,status TEXT NOT NULL DEFAULT 'payment_unconfigured',created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS posts(id TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),asset_id TEXT NOT NULL REFERENCES assets(id),caption TEXT NOT NULL,visibility TEXT NOT NULL DEFAULT 'pending' CHECK(visibility IN ('pending','public','rejected')),created_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS likes(user_id TEXT NOT NULL REFERENCES users(id),post_id TEXT NOT NULL REFERENCES posts(id) ON DELETE CASCADE,PRIMARY KEY(user_id,post_id));
+CREATE TABLE IF NOT EXISTS comments(id TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),post_id TEXT NOT NULL REFERENCES posts(id) ON DELETE CASCADE,body TEXT NOT NULL,visibility TEXT NOT NULL DEFAULT 'pending' CHECK(visibility IN ('pending','public','rejected')),created_at TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS assets_scene ON assets(scene_id);
+CREATE INDEX IF NOT EXISTS assets_owner ON assets(user_id);
+CREATE INDEX IF NOT EXISTS posts_visibility ON posts(visibility,created_at);
+CREATE TABLE IF NOT EXISTS essay_references(id TEXT PRIMARY KEY,author TEXT NOT NULL,title TEXT NOT NULL,content_json TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS beta_applications(user_id TEXT PRIMARY KEY REFERENCES users(id),display_name TEXT NOT NULL,feedback TEXT NOT NULL,referral TEXT NOT NULL,status TEXT NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','approved','rejected')),submitted_at TEXT NOT NULL,reviewed_at TEXT,reviewed_by TEXT REFERENCES users(id));
+CREATE TABLE IF NOT EXISTS beta_entitlements(user_id TEXT PRIMARY KEY REFERENCES users(id),position INTEGER UNIQUE NOT NULL CHECK(position BETWEEN 1 AND 100),granted_at TEXT NOT NULL,granted_by TEXT NOT NULL REFERENCES users(id));

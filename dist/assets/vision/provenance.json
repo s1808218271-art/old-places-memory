@@ -1,0 +1,7 @@
+{
+  "package": "@mediapipe/tasks-vision",
+  "version": "1.2.3",
+  "packageSource": "https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-1.2.3.tgz",
+  "modelSource": "https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_segmenter/float16/latest/selfie_segmenter.tflite",
+  "documentation": "https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter/web_js"
+}

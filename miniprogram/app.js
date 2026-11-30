@@ -1,0 +1,1 @@
+App({globalData:{scene:null,generatedImage:null,generatedAsset:null},onLaunch(){}});

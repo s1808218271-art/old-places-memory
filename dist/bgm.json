@@ -1,0 +1,72 @@
+[
+  {
+    "mood": "岁月静好",
+    "title": "Evening Fall (Harp)",
+    "label": "轻柔竖琴",
+    "isrc": "USUAN1100236",
+    "artist": "Kevin MacLeod",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100236",
+    "downloadSource": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Evening%20Fall%20-%20Harp.mp3",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Evening Fall (Harp) — Kevin MacLeod (incompetech.com), CC BY 4.0. Excerpt and fade-out.",
+    "file": "./assets/bgm/mood-1.mp3",
+    "bytes": 4759305
+  },
+  {
+    "mood": "红色记忆",
+    "title": "Heroic Age",
+    "label": "昂扬管弦",
+    "isrc": "USUAN1100848",
+    "artist": "Kevin MacLeod",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100848",
+    "downloadSource": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Heroic Age — Kevin MacLeod (incompetech.com), CC BY 4.0. Excerpt and fade-out.",
+    "file": "./assets/bgm/mood-2.mp3",
+    "bytes": 3902611
+  },
+  {
+    "mood": "港风金曲",
+    "title": "On the Cool Side",
+    "label": "复古爵士",
+    "isrc": "USUAN1100124",
+    "artist": "Kevin MacLeod",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100124",
+    "downloadSource": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20the%20Cool%20Side.mp3",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "On the Cool Side — Kevin MacLeod (incompetech.com), CC BY 4.0. Excerpt and fade-out.",
+    "file": "./assets/bgm/mood-3.mp3",
+    "bytes": 4208885
+  },
+  {
+    "mood": "奋斗岁月",
+    "title": "Carefree",
+    "label": "明亮轻快",
+    "isrc": "USUAN1400037",
+    "artist": "Kevin MacLeod",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+    "downloadSource": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Carefree — Kevin MacLeod (incompetech.com), CC BY 4.0. Excerpt and fade-out.",
+    "file": "./assets/bgm/mood-4.mp3",
+    "bytes": 6566713
+  },
+  {
+    "mood": "甜蜜恋曲",
+    "title": "Porch Swing Days - slower",
+    "label": "温柔木吉他",
+    "isrc": "USUAN1100715",
+    "artist": "Kevin MacLeod",
+    "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100715",
+    "downloadSource": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Porch%20Swing%20Days%20-%20slower.mp3",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Porch Swing Days - slower — Kevin MacLeod (incompetech.com), CC BY 4.0. Excerpt and fade-out.",
+    "file": "./assets/bgm/mood-5.mp3",
+    "bytes": 8653643
+  }
+]

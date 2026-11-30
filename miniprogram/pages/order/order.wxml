@@ -1,0 +1,1 @@
+<view class="page"><view class="title">{{product==='album'?'制作时光相册':'制作时光合影'}}</view><view class="title">拟定 ¥{{price}}</view><view class="intro">{{status}}</view><button bindtap="pay">登录并发起支付</button><view class="small">只有获得服务端真实签名参数才调用微信支付。支付结果以服务端通知验签确认。</view></view>
